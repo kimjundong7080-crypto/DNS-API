@@ -1,0 +1,9 @@
+name = "wp-static-cache-ui"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+account_id = "ff5fa9397a04ab0bd090bf26626f024f"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
